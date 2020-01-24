@@ -1,116 +1,115 @@
-VYOS01:
 
-ETH0: WAN
+`VYOS01:`
 
-Virtual VRRP IP: 10.0.17.76
+`ETH0: WAN`
 
-IP: 10.0.17.106
+`Virtual VRRP IP: 10.0.17.76`
 
-Firewall:
+`IP: 10.0.17.106`
 
-   Default-drop
+`Firewall:`
 
-   Accept state established
+   `Default-drop`
 
-   Accept 8/icmp
+   `Accept state established`
 
-   accept 80/tcp
+   `Accept 8/icmp`
 
-   accept 443/tcp
+   `accept 80/tcp`
 
-   accept VRRP from 10.0.5.56
+   `accept 443/tcp`
 
-NAT:
+   `accept VRRP from 10.0.5.56`
 
-   inbound ETH0 destination port 22/tcp -> 10.0.5.100
+`NAT:`
 
-   inbound ETH0 destination port 80/tcp -> 10.0.5.100
+   `inbound ETH0 destination port 22/tcp -> 10.0.5.100`
 
-   Ip address masquerade
+   `inbound ETH0 destination port 80/tcp -> 10.0.5.100`
 
-
-ETH1: LAN
-
-Virtual VRRP IP: 10.0.5.1
-
-IP: 10.0.5.2
-
-Firewall:
-
-   Default-drop
-
-   Accept state established
-
-   accept 80/tcp
-
-   accept 443/tcp
-
-   accept VRRP from 10.0.5.56
-
-NAT:
-
-   inbound ETH0 destination port 22/tcp -> 10.0.5.100
-
-   inbound ETH0 destination port 80/tcp -> 10.0.5.100
-
-   IP address masquerade
+   `Ip address masquerade`
 
 
-VYOS02:
+`ETH1: LAN`
 
-ETH0: WAN
+`Virtual VRRP IP: 10.0.5.1`
 
-Virtual VRRP IP: 10.0.17.76
+`IP: 10.0.5.2`
 
-IP: 10.0.17.56
+`Firewall:`
 
-Firewall:
+   `Default-drop`
 
-   Default-drop
+   `Accept state established`
 
-   Accept state established
+   `accept 80/tcp`
 
-   Accept 8/icmp
+   `accept 443/tcp`
 
-   accept 80/tcp
+   `accept VRRP from 10.0.5.56`
 
-   accept 443/tcp
+`NAT:`
 
-   accept VRRP from 10.0.5.56
+   `inbound ETH0 destination port 22/tcp -> 10.0.5.100`
 
-NAT:
+   `inbound ETH0 destination port 80/tcp -> 10.0.5.100`
 
-   inbound ETH0 destination port 22/tcp -> 10.0.5.100
-
-   inbound ETH0 destination port 80/tcp -> 10.0.5.100
-
-   Ip address masquerade
+   `IP address masquerade`
 
 
-ETH1: LAN
+`VYOS02:`
 
-Virtual VRRP IP: 10.0.5.1
+`ETH0: WAN`
 
-IP: 10.0.5.3
+`Virtual VRRP IP: 10.0.17.76`
 
-Firewall:
+`IP: 10.0.17.56`
 
-   Default-drop
+`Firewall:`
 
-   Accept state established
+   `Default-drop`
 
-   accept 80/tcp
+   `Accept state established`
 
-   accept 443/tcp
+   `Accept 8/icmp`
 
-   accept VRRP from 10.0.5.56
+   `accept 80/tcp`
 
-NAT:
+   `accept 443/tcp`
 
-   inbound ETH0 destination port 22/tcp -> 10.0.5.100
+   `accept VRRP from 10.0.5.56`
 
-   inbound ETH0 destination port 80/tcp -> 10.0.5.100
+`NAT:`
 
-   IP address masquerade
+   `inbound ETH0 destination port 22/tcp -> 10.0.5.100`
+
+   `inbound ETH0 destination port 80/tcp -> 10.0.5.100`
+
+   `Ip address masquerade`
 
 
+`ETH1: LAN`
+
+`Virtual VRRP IP: 10.0.5.1`
+
+`IP: 10.0.5.3`
+
+`Firewall:`
+
+   `Default-drop`
+
+   `Accept state established`
+
+   `accept 80/tcp`
+
+   `accept 443/tcp`
+
+   `accept VRRP from 10.0.5.56`
+
+`NAT:`
+
+   `inbound ETH0 destination port 22/tcp -> 10.0.5.100`
+
+   `inbound ETH0 destination port 80/tcp -> 10.0.5.100`
+
+   `IP address masquerade`
