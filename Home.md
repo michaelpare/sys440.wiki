@@ -1,1 +1,1 @@
-[Network Configuration](https://github.com/michaelpare/sys440/wiki/network_configuration)
+[Network Configuration](https://github.com/michaelpare/sys440/wiki/Network-Configuration)
