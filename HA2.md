@@ -1,0 +1,29 @@
+HA2:
+
+IP: 10.0.6.6
+
+Gateway: 10.0.6.1
+
+Applications:
+
+HaProxy: Load Balancer service
+
+Round robin configured to Web01 (10.0.5.100) and Web02 (10.0.5.200)
+
+Listens on: 10.0.6.7 (Virtual IP)
+
+KeepAlive: Redundancy service
+
+Configured between HA1 and HA2 to transfer a Virtual IP between the servers.
+
+Virtual IP: 10.0.6.7
+
+HA1 is backup with priority 100.
+
+Script to check haproxy service using killall will check if service is down.
+
+2 other scripts:
+
+notify_master: if becoming master again, start HaProxy
+
+notify_backup: if becoming backup, stop HaProxy
