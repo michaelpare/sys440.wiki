@@ -1,1 +1,1 @@
-[Router Redundancy Project](https://github.com/michaelpare/sys440/wiki/Router-Redundancy-Project)
+[Network Configuration](https://github.com/michaelpare/sys440/wiki/Router-Redundancy-Project)
