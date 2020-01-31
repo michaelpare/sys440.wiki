@@ -23,9 +23,9 @@ Firewall:
 
 NAT:
 
-   inbound ETH0 destination port 22/tcp -> 10.0.5.100
+   inbound ETH0 destination port 22/tcp -> 10.0.6.7
 
-   inbound ETH0 destination port 80/tcp -> 10.0.5.100
+   inbound ETH0 destination port 80/tcp -> 10.0.6.7
 
    Ip address masquerade
 
@@ -47,13 +47,27 @@ Firewall:
    accept 443/tcp
 
    accept VRRP from 10.0.5.56
-
 NAT:
+   IP address masquerade
 
-   inbound ETH0 destination port 22/tcp -> 10.0.5.100
+ETH2: OPT
 
-   inbound ETH0 destination port 80/tcp -> 10.0.5.100
+Virtual VRRP IP: 10.0.6.1
 
+IP: 10.0.6.2
+
+Firewall:
+
+   Default-drop
+
+   Accept state established
+
+   accept 80/tcp
+
+   accept 443/tcp
+
+   accept VRRP
+NAT:
    IP address masquerade
 
 
@@ -81,9 +95,9 @@ Firewall:
 
 NAT:
 
-   inbound ETH0 destination port 22/tcp -> 10.0.5.100
+   inbound ETH0 destination port 22/tcp -> 10.0.6.7
 
-   inbound ETH0 destination port 80/tcp -> 10.0.5.100
+   inbound ETH0 destination port 80/tcp -> 10.0.6.7
 
    Ip address masquerade
 
@@ -107,9 +121,24 @@ Firewall:
    accept VRRP from 10.0.5.56
 
 NAT:
+   IP address masquerade
 
-   inbound ETH0 destination port 22/tcp -> 10.0.5.100
+ETH2: OPT
 
-   inbound ETH0 destination port 80/tcp -> 10.0.5.100
+Virtual VRRP IP: 10.0.6.1
 
+IP: 10.0.6.3
+
+Firewall:
+
+   Default-drop
+
+   Accept state established
+
+   accept 80/tcp
+
+   accept 443/tcp
+
+   accept VRRP
+NAT:
    IP address masquerade
