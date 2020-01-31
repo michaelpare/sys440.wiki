@@ -10,6 +10,8 @@ HaProxy: Load Balancer service
 
 Round robin configured to Web01 (10.0.5.100) and Web02 (10.0.5.200)
 
+When web01 fails, switches to web02.
+
 Listens on: 10.0.6.7 (Virtual IP)
 
 KeepAlive: Redundancy service
