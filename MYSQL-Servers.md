@@ -1,6 +1,6 @@
 ## Context
 
-Galera combines U1 and U2, while mysqldump and scp provides a backup that is sent to U3.
+Galera combines U1 and U2, while mysqldump and scp provides a backup that is sent to U3. Keepalive between U1 and U2 allows a single IP between both servers, incase one goes down.
 
 
 ## U1: Galera
