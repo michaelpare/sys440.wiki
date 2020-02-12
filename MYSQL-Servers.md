@@ -10,9 +10,7 @@ IP: 10.0.5.10
 Installed Packages:
 Mariadb (MYSQL) with Galera
 
-Galera Config
-
-![](https://imgur.com/a/IYPrHKP)
+![Galera Config](https://imgur.com/a/IYPrHKP)
 
 ## U2: Galera
 IP: 10.0.5.11
@@ -22,7 +20,7 @@ Mariadb (MYSQL) with Galera
 
 Galera Config
 
-![](https://imgur.com/a/p7XTKs5)
+![Galera Config](https://imgur.com/a/p7XTKs5)
 
 ## U3: Backup Server
 IP: 10.0.5.12
