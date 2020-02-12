@@ -10,6 +10,8 @@ IP: 10.0.5.10
 Installed Packages:
 Mariadb (MYSQL) with Galera
 
+Galera Config
+
 ![Galera Config](https://i.imgur.com/ykSbIiN.png)
 
 ## U2: Galera
