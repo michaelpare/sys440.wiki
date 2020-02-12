@@ -9,3 +9,5 @@
 [HA1](https://github.com/michaelpare/sys440/wiki/HA1)
 
 [HA2](https://github.com/michaelpare/sys440/wiki/HA2)
+
+[MYSQL Servers](https://github.com/michaelpare/sys440/wiki/MYSQL-Servers)
