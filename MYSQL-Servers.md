@@ -7,23 +7,25 @@ Galera combines U1 and U2, while mysqldump and scp provides a backup that is sen
 
 IP: 10.0.5.10
 
-Installed Features:
+Installed Packages:
 Mariadb (MYSQL) with Galera
 
-[U1 Galera Config]()
+Galera Config
 
+![](https://imgur.com/a/IYPrHKP)
 
 ## U2: Galera
 IP: 10.0.5.11
 
-Installed Features:
+Installed Packages:
 Mariadb (MYSQL) with Galera
 
-[U2 Galera Config]()
+Galera Config
 
+![](https://imgur.com/a/p7XTKs5)
 
 ## U3: Backup Server
 IP: 10.0.5.12
 
-Installed Features:
+Installed Packages:
 Mariadb (MYSQL)
